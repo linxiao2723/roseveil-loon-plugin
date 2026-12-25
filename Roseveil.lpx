@@ -7,7 +7,7 @@
 [Argument]
 enabled = switch,true,tag=启用定时保活
 [Script]
-http-request ^https:\/\/(roseveil\.emby|userroseveilemby)\.xiaov8\.com(:443)?\/ script-path=https://raw.githubusercontent.com/linxiao2723/roseveil-loon-plugin/main/roseveil.js,tag=Roseveil凭据抓取,enable=true
+http-request ^https:\/\/(roseveil\.emby|userroseveilemby|cfroseveilemby)\.xiaov8\.com(:443)?\/ script-path=https://raw.githubusercontent.com/linxiao2723/roseveil-loon-plugin/main/roseveil.js,tag=Roseveil凭据抓取,enable=true
 cron "0 20 * * *" script-path=https://raw.githubusercontent.com/linxiao2723/roseveil-loon-plugin/main/roseveil.js,tag=Roseveil每日保活,timeout=900,enable={enabled}
 [Mitm]
-hostname = roseveil.emby.xiaov8.com, userroseveilemby.xiaov8.com
+hostname = roseveil.emby.xiaov8.com, userroseveilemby.xiaov8.com, cfroseveilemby.xiaov8.com
