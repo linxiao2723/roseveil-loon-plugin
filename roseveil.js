@@ -1,6 +1,6 @@
 // Roseveil 保活脚本 (Loon)
 // 模式由 $argument.mode 决定: capture | cron
-const EMBY = "https://roseveil.emby.xiaov8.com/emby";
+const EMBY = "https://cfroseveilemby.xiaov8.com/emby";
 const TGAPP = "https://userroseveilemby.xiaov8.com/tgapp/api";
 const K = { token: "roseveil_emby_token", auth: "roseveil_emby_auth", init: "roseveil_init_data", item: "roseveil_item_id" };
 
