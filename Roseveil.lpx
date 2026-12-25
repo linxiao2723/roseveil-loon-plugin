@@ -1,0 +1,13 @@
+#!name = Roseveil 保活签到
+#!desc = 每日模拟观影 12 分钟后自动签到。首次使用先打开一次 Emby 播放和机器人网页，插件会自动保存凭据到本地。
+#!author = 小秘书
+#!system = iOS,iPadOS
+#!loon_version = 3.5.1(983)
+#!tag = 签到,Emby
+[Argument]
+enabled = switch,true,tag=启用定时保活
+[Script]
+http-request ^https:\/\/(roseveil\.emby|userroseveilemby)\.xiaov8\.com\/ script-path=https://raw.githubusercontent.com/linxiao2723/roseveil-loon-plugin/main/roseveil.js,tag=Roseveil凭据抓取,enable=true
+cron "0 20 * * *" script-path=https://raw.githubusercontent.com/linxiao2723/roseveil-loon-plugin/main/roseveil.js,tag=Roseveil每日保活,timeout=900,enable={enabled}
+[Mitm]
+hostname = roseveil.emby.xiaov8.com, userroseveilemby.xiaov8.com
